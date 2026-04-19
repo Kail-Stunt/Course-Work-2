@@ -10,7 +10,6 @@ import java.util.*;
 public class JavaQuestionService implements QuestionService {
 
     private final Set<Question> questions = new LinkedHashSet<>();
-    private Random rnd = new Random();
     @Override
     public Question add(String question, String answer) {
         if (question == null || answer == null || question.isBlank() || answer.isBlank()) {
@@ -48,7 +47,6 @@ public class JavaQuestionService implements QuestionService {
         return list.get(list.size() - 1);
     }
 
-    // Для тестовых данных
     @EventListener(ContextRefreshedEvent.class)
     public void init() {
         add("Что такое JVM?", "Java Virtual Machine");

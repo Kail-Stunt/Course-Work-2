@@ -35,6 +35,6 @@ public class Question {
 
     @Override
     public String toString() {
-        return "Вопрос " + "вопрос ='" + questionName + '\'' + ", ответ ='" + answer + '\'';
+        return "Вопрос " + questionName + '\'' + ", ответ ='" + answer + '\'';
     }
 }
